@@ -1,0 +1,6 @@
+{
+  "name": "Rafi Bhai GC",
+  "description": "RAFI BHAI GC — বাংলা গ্রুপে যোগ দেওয়ার নিবন্ধন ফর্ম, রিয়েল-টাইম ও JavaScript ভ্যালিডেশন এবং সদস্য তালিকা।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
